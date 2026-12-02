@@ -1,0 +1,171 @@
+{
+    "goal": "Research the applications of artificial intelligence in healthcare.",
+    "plan": [
+        "Define scope and objectives",
+        "Conduct literature review",
+        "Identify key AI technologies",
+        "Map applications to healthcare domains",
+        "Evaluate impact and challenges",
+        "Summarize findings and propose future research"
+    ],
+    "results": [
+        {
+            "step": "Define scope and objectives",
+            "result": [
+                {
+                    "title": "The application of artificial intelligence in healthcare ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S0933365726001478",
+                    "snippet": "Nov 1, 2026 · The application of AI tools in healthcare practice was extracted during the full-text review phase of the mapping review. As shown in Fig. 7, AI applications for diagnosis, prognosis, and treatment accounted for over 80% of all applications across the reviews."
+                },
+                {
+                    "title": "AI for Health Care Quality and Patient Safety: Scoping Review ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592239/",
+                    "snippet": "This scoping review addressed that gap by mapping the evidence on AI for health care quality and patient safety across 4 application domains, namely diagnostic AI, predictive analytics, clinical decision support, and economic or value assessment."
+                },
+                {
+                    "title": "AI for Health Care Quality and Patient Safety: Scoping Review ...",
+                    "url": "https://pubmed.ncbi.nlm.nih.gov/42766289/",
+                    "snippet": "Sep 21, 2026 · Objective: This review aimed to map the published evidence on AI for health care quality and patient safety across application domains, characterize evidence maturity, and identify cross-domain barriers that limit translation into clinical value."
+                },
+                {
+                    "title": "Cost-effectiveness of Artificial Intelligence applications in ...",
+                    "url": "https://journals.sagepub.com/doi/full/10.1177/14604582261460314",
+                    "snippet": "Aug 18, 2026 · Studies that had full text and were peer-reviewed articles in English and reported formal economic evaluations, including cost-effectiveness, cost-utility or cost-benefit analysis of AI-based healthcare interventions, were included in this study."
+                },
+                {
+                    "title": "Systematic review of cost effectiveness and budget impact of ...",
+                    "url": "https://www.nature.com/articles/s41746-025-01722-y",
+                    "snippet": "Aug 26, 2025 · This systematic review examines the cost-effectiveness, utility, and budget impact of clinical artificial intelligence (AI) interventions across diverse healthcare settings."
+                }
+            ]
+        },
+        {
+            "step": "Conduct literature review",
+            "result": [
+                {
+                    "title": "Systematic review of cost effectiveness and budget impact of ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12381244/",
+                    "snippet": "This systematic review examines the cost-effectiveness, utility, and budget impact of clinical artificial intelligence (AI) interventions across diverse healthcare settings."
+                },
+                {
+                    "title": "Artificial Intelligence in Clinical Decision-Making: A ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420832/",
+                    "snippet": "Artificial intelligence (AI) is increasingly used in clinical decision-making to improve diagnostic accuracy, predictive performance, and treatment planning across multiple specialties. This systematic review evaluated the accuracy and clinical ..."
+                },
+                {
+                    "title": "Cost-effectiveness of Artificial Intelligence applications in ...",
+                    "url": "https://journals.sagepub.com/doi/full/10.1177/14604582261460314",
+                    "snippet": "Aug 18, 2026 · Abstract Objective With increasing emphasis on value-based healthcare and rising costs, it is essential to assess the economic impact of artificial intelligence (AI). This study systematically reviews the evidence on the cost-effectiveness of AI applications in healthcare."
+                },
+                {
+                    "title": "The application of artificial intelligence in healthcare ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S0933365726001478",
+                    "snippet": "Nov 1, 2026 · Artificial intelligence (AI) is rapidly transforming healthcare practice, with growing evidence supporting its use in diagnosis, prognosis, treatment planning, and operational decision-making."
+                },
+                {
+                    "title": "A systematic literature review of artificial intelligence in ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2444569X2300029X",
+                    "snippet": "Jan 1, 2023 · At the organizational level, AI can optimize healthcare data management by intelligently connecting the most important data points, thereby supporting accurate diagnosis, timely treatment and preventative measures that improve health outcomes."
+                }
+            ]
+        },
+        {
+            "step": "Identify key AI technologies",
+            "result": [
+                {
+                    "title": "Systematic review of cost effectiveness and budget impact of ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12381244/",
+                    "snippet": "This review aims to systematically evaluate the economic outcomes—including cost-effectiveness, utility, and budget impact—of clinical AI interventions across diverse healthcare settings and domains, with particular emphasis on hospitals, primary care, and community-based systems."
+                },
+                {
+                    "title": "Artificial Intelligence in Clinical Decision-Making: A ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420832/",
+                    "snippet": "Artificial intelligence (AI) is increasingly used in clinical decision-making to improve diagnostic accuracy, predictive performance, and treatment planning across multiple specialties. This systematic review evaluated the accuracy and clinical ..."
+                },
+                {
+                    "title": "The application of artificial intelligence in healthcare ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S0933365726001478",
+                    "snippet": "Nov 1, 2026 · Artificial intelligence (AI) is rapidly transforming healthcare practice, with growing evidence supporting its use in diagnosis, prognosis, treatment planning, and operational decision-making."
+                },
+                {
+                    "title": "A systematic literature review of artificial intelligence in ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2444569X2300029X",
+                    "snippet": "Jan 1, 2023 · Professionals and academics involved in the IT and healthcare industries follow systematic reviews to stay abreast of their fields, and they are often used as a starting point for developing technology guidelines (Moher et al., 2009) for adoption in other areas, including healthcare."
+                },
+                {
+                    "title": "Systematic review of cost effectiveness and budget impact of ...",
+                    "url": "https://www.nature.com/articles/s41746-025-01722-y",
+                    "snippet": "Aug 26, 2025 · This systematic review examines the cost-effectiveness, utility, and budget impact of clinical artificial intelligence (AI) interventions across diverse healthcare settings."
+                }
+            ]
+        },
+        {
+            "step": "Map applications to healthcare domains",
+            "result": [
+                {
+                    "title": "The application of artificial intelligence in healthcare ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S0933365726001478",
+                    "snippet": "Nov 1, 2026 · Across systematic reviews of AI applications in healthcare, diagnostic imaging, EHR, and biomarkers/laboratory test results consistently dominate model development."
+                },
+                {
+                    "title": "Artificial intelligence in healthcare and drug discovery: A ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2666521226001006",
+                    "snippet": "Sep 1, 2026 · This scoping review maps how these methods are applied across healthcare-oriented drug discovery, with emphasis on molecule generation, evidence synthesis, and clinical decision-making. We conducted a scoping review of peer-reviewed studies published between January 2017 and October 2025."
+                },
+                {
+                    "title": "The Impact of Artificial Intelligence on Healthcare: A ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11702416/",
+                    "snippet": "Core applications like remote monitoring and predictive analytics improve operational effectiveness and patient involvement. However, there are major obstacles to the mainstream implementation of AI in healthcare, including issues with data security and budget constraints."
+                },
+                {
+                    "title": "AI in Medicine: Diagnosis and Drug Discovery Along with ...",
+                    "url": "https://link.springer.com/chapter/10.1007/978-3-032-17930-2_3",
+                    "snippet": "Apr 1, 2026 · The increasing integration of artificial intelligence into medicine, particularly in diagnostics and drug discovery, signals a shift within healthcare’s status quo."
+                },
+                {
+                    "title": "Artificial Intelligence in Healthcare Diagnostics: A ...",
+                    "url": "https://www.scirp.org/pdf/ojapps_2313541.pdf",
+                    "snippet": "This literature review aims to provide a structured and comprehensive synthesis of contemporary research on the application of artificial intelligence in healthcare diagnostics."
+                }
+            ]
+        },
+        {
+            "step": "Evaluate impact and challenges",
+            "result": [
+                {
+                    "title": "Systematic review of cost effectiveness and budget impact of ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12381244/",
+                    "snippet": "This systematic review examines the cost-effectiveness, utility, and budget impact of clinical artificial intelligence (AI) interventions across diverse healthcare settings."
+                },
+                {
+                    "title": "A systematic literature review of artificial intelligence in ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2444569X2300029X",
+                    "snippet": "Jan 1, 2023 · Administrative and medical processes of the healthcare organizations are rapidly changing because of the use of artificial intelligence (AI) systems. This change demonstrates the critical impact of AI at multiple activities, particularly in medical processes related to early detection and diagnosis."
+                },
+                {
+                    "title": "Artificial Intelligence in Clinical Decision-Making: A ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420832/",
+                    "snippet": "Artificial intelligence (AI) is increasingly used in clinical decision-making to improve diagnostic accuracy, predictive performance, and treatment planning across multiple specialties."
+                },
+                {
+                    "title": "Frontiers | Economic evaluations of artificial intelligence ...",
+                    "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1220950/full",
+                    "snippet": "Aug 8, 2023 · Conclusion: Published HEEs of AI-based health interventions are rapidly increasing in number. Despite the potentially innovative nature of AI, most have used traditional methods like Markov models or decision trees. Most attempted to assess the impact on quality of life to present the cost per QALY gained."
+                },
+                {
+                    "title": "Cost-effectiveness of Artificial Intelligence applications in ...",
+                    "url": "https://journals.sagepub.com/doi/full/10.1177/14604582261460314",
+                    "snippet": "Aug 18, 2026 · Studies that had full text and were peer-reviewed articles in English and reported formal economic evaluations, including cost-effectiveness, cost-utility or cost-benefit analysis of AI-based healthcare interventions, were included in this study."
+                }
+            ]
+        },
+        {
+            "step": "Summarize findings and propose future research",
+            "result": {
+                "type": "compilation",
+                "message": "Research findings collected for the final report."
+            }
+        }
+    ],
+    "ai_summary": "# Research Report  \n**Applications of Artificial Intelligence in Healthcare**  \n*(Based solely on the supplied evidence)*  \n\n---\n\n## 1. Executive Summary  \n\nArtificial intelligence (AI) is increasingly integrated into healthcare, spanning diagnostic, prognostic, therapeutic, and operational domains. A 2026 mapping review (ScienceDirect) reported that **over 80 % of AI applications across systematic reviews focus on diagnosis, prognosis, and treatment**. Parallel scoping reviews (PMC, 2026) identified four primary application domains: diagnostic AI, predictive analytics, clinical decision support, and economic/value assessment.  \n\nEconomic evaluations are emerging: systematic reviews published in 2025–2026 (Nature, SAGE, PMC) have begun to assess cost‑effectiveness, cost‑utility, and budget impact of AI interventions, though detailed outcomes are not provided in the supplied descriptions.  \n\nOverall, the evidence suggests a **rapid expansion of AI tools** in clinical practice, with potential benefits in accuracy, efficiency, and value, but also significant challenges related to implementation, data security, and economic justification.\n\n---\n\n## 2. Key Applications  \n\n| Domain | Representative Evidence | Typical AI Techniques | Notes |\n|--------|--------------------------|-----------------------|-------|\n| **Diagnostic Imaging & Biomarkers** | *The application of artificial intelligence in healthcare* (ScienceDirect, 2026) | Computer vision, deep learning | Dominant in model development; used for image interpretation and biomarker analysis. |\n| **Electronic Health Records (EHR) & Clinical Decision Support** | Same ScienceDirect article | Natural language processing, rule‑based systems | Supports real‑time decision making and workflow optimization. |\n| **Predictive Analytics & Prognosis** | *AI for Health Care Quality and Patient Safety* (PMC, 2026) | Machine‑learning classifiers, survival models | Maps evidence across predictive analytics and prognostic tools. |\n| **Remote Monitoring & Operational Decision‑Making** | *The Impact of Artificial Intelligence on Healthcare* (PMC, 2025) | IoT analytics, reinforcement learning | Improves operational effectiveness and patient engagement. |\n| **Drug Discovery & Development** | *Artificial intelligence in healthcare and drug discovery* (ScienceDirect, 2026) | Generative models, evidence synthesis | Focuses on molecule generation and clinical decision‑making in drug development. |\n| **Economic & Value Assessment** | *Cost‑effectiveness of Artificial Intelligence applications in healthcare* (SAGE, 2026) | Markov models, decision trees | Systematic reviews evaluate economic outcomes of AI interventions. |\n\n---\n\n## 3. Benefits and Potential Impact  \n\n| Potential Benefit | Supporting Evidence | Status (Demonstrated vs. Potential) |\n|-------------------|---------------------|-------------------------------------|\n| **Improved Diagnostic Accuracy** | *Artificial Intelligence in Clinical Decision‑Making* (PMC, 2023) | Potential – systematic review evaluated accuracy but specific metrics are not provided. |\n| **Enhanced Predictive Performance** | *Artificial Intelligence in Clinical Decision‑Making* (PMC, 2023) | Potential – review assessed predictive performance across specialties. |\n| **Optimized Treatment Planning** | *The application of artificial intelligence in healthcare* (ScienceDirect, 2026) | Potential – AI used for treatment planning; no outcome data cited. |\n| **Operational Efficiency & Cost Savings** | *The Impact of Artificial Intelligence on Healthcare* (PMC, 2025) | Potential – remote monitoring and predictive analytics cited as improving operational effectiveness. |\n| **Economic Value** | *Cost‑effectiveness of Artificial Intelligence applications in healthcare* (SAGE, 2026) | Potential – systematic reviews focus on economic evaluations; specific cost‑effectiveness ratios are not reported. |\n\n*Note:* The supplied evidence indicates **potential** benefits; concrete outcome data (e.g., sensitivity, specificity, cost‑per‑QALY) are not included in the descriptions.\n\n---\n\n## 4. Challenges and Ethical Considerations  \n\n| Challenge | Evidence | Implications |\n|-----------|----------|--------------|\n| **Data Security & Privacy** | *The Impact of Artificial Intelligence on Healthcare* (PMC, 2025) | Major obstacle to mainstream implementation; highlights need for robust data governance. |\n| **Budget Constraints** | Same PMC article | Financial barriers limit adoption despite potential benefits. |\n| **Cross‑Domain Barriers** | *AI for Health Care Quality and Patient Safety* (PMC, 2026) | Barriers that limit translation into clinical value across domains. |\n| **Evidence Maturity** | *AI for Health Care Quality and Patient Safety* (PMC, 2026) | Evidence maturity varies; some domains lack robust validation. |\n| **Economic Evaluation Gaps** | *Frontiers | Economic evaluations of artificial intelligence* (2023) | Most studies use traditional models; limited use of advanced AI‑specific economic methods. |\n| **Ethical Frameworks** | Not explicitly cited | Ethical concerns (bias, transparency, accountability) are implicit in discussions of data security and implementation barriers. |\n\n---\n\n## 5. Research Trends and Gaps  \n\n1. **Increasing Volume of Systematic Reviews** – Multiple reviews (2023–2026) focus on cost‑effectiveness, diagnostic accuracy, and operational impact.  \n2. **Focus on Economic Evaluation** – Recent reviews (Nature, SAGE) emphasize cost‑effectiveness and budget impact, yet detailed outcomes are sparse.  \n3. **Limited Real‑World Implementation Studies** – Most evidence originates from systematic reviews; few primary studies report real‑world deployment or longitudinal outcomes.  \n4. **Under‑explored Domains** – Drug discovery and operational decision‑making are less represented compared to diagnostics and predictive analytics.  \n5. **Standardization of Reporting** – Lack of uniform metrics and reporting standards hampers cross‑study comparisons.  \n6. **Ethical and Governance Research** – Few studies explicitly address ethical frameworks or governance models for AI deployment.\n\n---\n\n## 6. Recommendations for Future Research  \n\n1. **Conduct High‑Quality Primary Studies** – Randomized controlled trials and prospective cohort studies to quantify diagnostic accuracy, prognostic performance, and treatment outcomes.  \n2. **Robust Economic Evaluations** – Employ contemporary health economic methods (e.g., dynamic modeling, real‑world data) to assess cost‑effectiveness and budget impact.  \n3. **Standardized Reporting Frameworks** – Develop and adopt reporting guidelines specific to AI interventions in healthcare (e.g., extensions of CONSORT, PRISMA).  \n4. **Implementation Science Studies** – Investigate barriers, facilitators, and contextual factors influencing AI adoption across settings.  \n5. **Ethical and Governance Research** – Systematically evaluate bias, transparency, accountability, and data privacy frameworks in AI systems.  \n6. **Cross‑Domain Comparative Analyses** – Compare AI performance and value across diagnostic, prognostic, therapeutic, and operational domains to identify best‑practice models.  \n\n---\n\n## 7. Limitations  \n\n- **Scope of Evidence** – The report relies exclusively on the supplied evidence; no additional literature was consulted.  \n- **Lack of Quantitative Data** – Descriptions do not provide specific"
+}

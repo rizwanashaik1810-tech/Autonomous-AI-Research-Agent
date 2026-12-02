@@ -1,0 +1,147 @@
+{
+    "goal": "Research the applications of artificial intelligence in healthcare.",
+    "plan": [
+        "Identify key AI domains in healthcare.",
+        "Review literature on AI diagnostic tools.",
+        "Examine AI in treatment planning and personalized medicine.",
+        "Investigate AI for administrative and operational efficiency.",
+        "Analyze regulatory and ethical considerations.",
+        "Compile findings into a structured report."
+    ],
+    "results": [
+        {
+            "step": "Identify key AI domains in healthcare.",
+            "result": [
+                {
+                    "title": "Artificial intelligence in healthcare - Wikipedia",
+                    "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+                    "snippet": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, [1] patient monitoring, drug development, [2] disease prognosis, and clinical decision support systems. [3][4][5]"
+                },
+                {
+                    "title": "Artificial intelligence in healthcare: applications ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645148/",
+                    "snippet": "This narrative review evaluates the role of artificial intelligence (AI) in healthcare, summarizing its historical evolution, current applications across medical and surgical specialties, and implications for allied health professions and biomedical research."
+                },
+                {
+                    "title": "AI in Healthcare: Key Use Cases, Challenges, and Trends",
+                    "url": "https://www.invensis.net/blog/ai-in-healthcare",
+                    "snippet": "Jun 6, 2025 · AI in Healthcare is transforming care with smarter diagnostics, predictive analytics, and personalization. Explore key use cases and challenges."
+                },
+                {
+                    "title": "AI in healthcare - IBM",
+                    "url": "https://www.ibm.com/think/topics/ai-in-healthcare",
+                    "snippet": "Jul 29, 2026 · Artificial intelligence (AI) is becoming one of the most influential technologies in healthcare by automating routine work, making better use of data and supporting clinical decision-making."
+                },
+                {
+                    "title": "AI in Healthcare: Key Trends in Intelligent Care",
+                    "url": "https://www.analyticsinsight.net/artificial-intelligence/ai-in-healthcare-2026-what-are-the-key-trends-driving-intelligent-practices",
+                    "snippet": "Jan 15, 2026 · AI now supports daily healthcare work by reducing paperwork and saving doctors' time. Generative AI shifts from experiments to real clinical and admin use. Rules, safety, and trust decide how fast AI grows in healthcare systems. Healthcare has advanced rapidly in recent times."
+                }
+            ]
+        },
+        {
+            "step": "Review literature on AI diagnostic tools.",
+            "result": [
+                {
+                    "title": "Artificial Intelligence in Healthcare Diagnostics: A ...",
+                    "url": "https://www.scirp.org/pdf/ojapps_2313541.pdf",
+                    "snippet": "This structured narrative review synthesizes recent evidence on AI applications in healthcare diagnostics, focusing on methodological approaches, clinical performance, and the ethical and regulatory challenges that shape real-world adoption."
+                },
+                {
+                    "title": "Implementation of AI-Driven Diagnostic Tools to Improve ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12892150/",
+                    "snippet": "This review was designed as an umbrella-style synthesis of review-level evidence, focusing on systematic, scoping, and policy reviews examining AI-enabled diagnostic tools in rural and underserved healthcare settings."
+                },
+                {
+                    "title": "Artificial Intelligence in Digital Self-Diagnosis Tools: A ...",
+                    "url": "https://www.sciencedirect.com/science/article/pii/S2949761225000495",
+                    "snippet": "Sep 1, 2025 · We conducted a comprehensive literature search on AI and health using Google Scholar (April to June 2023). Our findings reveal a significant increase in AI and digital healthcare research since 2019, along with diverse terminology for self-diagnosis tools."
+                },
+                {
+                    "title": "Artificial Intelligence in Healthcare Diagnostics: A ...",
+                    "url": "https://www.researchgate.net/publication/399031253_Artificial_Intelligence_in_Healthcare_Diagnostics_A_Literature_Review",
+                    "snippet": "Jan 1, 2025 · AI-driven diagnostics, predictive modeling, and personalized treatment plans emerge as transformative tools, enhancing clinical decision-making and patient outcomes."
+                },
+                {
+                    "title": "Artificial Intelligence in Clinical Decision-Making: A ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420832/",
+                    "snippet": "This systematic review demonstrates that AI achieves high quantitative diagnostic and predictive accuracy across multiple clinical specialities, particularly in imaging-based medicine."
+                }
+            ]
+        },
+        {
+            "step": "Examine AI in treatment planning and personalized medicine.",
+            "result": {
+                "error": "Web search failed: No results found.",
+                "recovered": false
+            }
+        },
+        {
+            "step": "Investigate AI for administrative and operational efficiency.",
+            "result": [
+                {
+                    "title": "AI for Operational Efficiency – Use Cases and Examples - Zartis",
+                    "url": "https://www.zartis.com/ai-for-operational-efficiency-use-cases-and-examples/",
+                    "snippet": "Express the power of AI for operational efficiency! Explore real-world use cases & examples that showcase how AI can streamline tasks, boost your business growth, etc."
+                },
+                {
+                    "title": "Case Study: Transforming Operational and Organizational ...",
+                    "url": "https://link.springer.com/chapter/10.1007/978-3-031-88188-6_2",
+                    "snippet": "May 24, 2025 · Machine learning (ML) and artificial intelligence (AI) are revolutionizing the world, creating a new era in the realm of technology. They are transforming the way we approach problem-solving and decision-making in the digital age."
+                },
+                {
+                    "title": "(PDF) AI-DRIVEN AUTOMATION IN ADMINISTRATIVE PROCESSES ...",
+                    "url": "https://www.researchgate.net/publication/380921289_AI-DRIVEN_AUTOMATION_IN_ADMINISTRATIVE_PROCESSES_ENHANCING_EFFICIENCY_AND_ACCURACY",
+                    "snippet": "May 27, 2024 · Through an in-depth examination of various applications, from document management to dynamic task prioritization, the study showcases how artificial intelligence can revolutionize traditional..."
+                },
+                {
+                    "title": "Operational Efficiency Case Study: 50% Less Manual Processing",
+                    "url": "https://www.turing.com/case-study/ai-driven-automation-operational-efficiency",
+                    "snippet": "See how AI-driven automation reduced manual work by 50%, improved reporting by 30%, and boosted content output by 25% for a private equity firm."
+                },
+                {
+                    "title": "Case Study: AI Strategy for Operational Efficiency | Zilbix",
+                    "url": "https://www.zilbix.com/case-studies/ai-strategy-for-operational-efficiency/",
+                    "snippet": "Discover how AI strategy and implementation enhance efficiency, streamline processes and drive measurable business results."
+                }
+            ]
+        },
+        {
+            "step": "Analyze regulatory and ethical considerations.",
+            "result": [
+                {
+                    "title": "Regulatory and Ethical Considerations | Springer Nature LinkEthical & Regulatory Oversight ConsiderationsEthics in scientific research: a lens into its importance ...(PDF) Ethics and regulatory aspects in medical researchEthical and Regulatory Aspects of Clinical Research(PDF) Exploring Ethical Considerations in Research ...Ethical and Regulatory Frameworks for Artificial Intelligence ...",
+                    "url": "https://link.springer.com/chapter/10.1007/978-981-97-5906-4_11",
+                    "snippet": "Aug 19, 2024 · By integrating regulatory compliance and ethical considerations into the development and utilization of biomaterials, we can harness their transformative potential while safeguarding human health and societal values. In this article, the authors briefly survey the current state of evidence that is available to inform clinical care and other health-related decisions and discuss the potential for pragmatic clinical trials to improve this state of affairs. Institutions and researchers should cultivate an environment where ethical considerations are integral to the research process, encouraging transparency, accountability, and social responsibility. Jan 3, 2009 · The article describes the development of ethical and regulatory principles in medical research. A brief historical compendium of the evolution of guidelines and regulatory specification... Identify and apply relevant considerations for assessment of research risks and benefits. Explore the ethical requirement of fair subject selection and its application. Jun 19, 2026 · We see a gap in the literature between the ethical guidelines suggested so far for the ethical conduction of research andthe issues faced in the practice of the same. The rapid integration of artificial intelligence (AI) into clinical research is transforming the landscape of biomedical innovation, influencing numerous phases of research, with critical ethical and legal implications. Regulation (EU) 2024/1689, ..."
+                },
+                {
+                    "title": "Ethical & Regulatory Oversight Considerations",
+                    "url": "https://dcricollab.dcri.duke.edu/sites/NIHKR/KR/AcademyHealth+D&I+Workshop+2024_Ethics+Regulatory_Slides_Morain.pdf",
+                    "snippet": "In this article, the authors briefly survey the current state of evidence that is available to inform clinical care and other health-related decisions and discuss the potential for pragmatic clinical trials to improve this state of affairs."
+                },
+                {
+                    "title": "Ethics in scientific research: a lens into its importance ...",
+                    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060189/",
+                    "snippet": "Institutions and researchers should cultivate an environment where ethical considerations are integral to the research process, encouraging transparency, accountability, and social responsibility."
+                },
+                {
+                    "title": "(PDF) Ethics and regulatory aspects in medical research",
+                    "url": "https://www.researchgate.net/publication/225589578_Ethics_and_regulatory_aspects_in_medical_research",
+                    "snippet": "Jan 3, 2009 · The article describes the development of ethical and regulatory principles in medical research. A brief historical compendium of the evolution of guidelines and regulatory specification..."
+                },
+                {
+                    "title": "Ethical and Regulatory Aspects of Clinical Research",
+                    "url": "https://www.cc.nih.gov/bioethics/courses/ethical-regulatory-aspects",
+                    "snippet": "Identify and apply relevant considerations for assessment of research risks and benefits. Explore the ethical requirement of fair subject selection and its application."
+                }
+            ]
+        },
+        {
+            "step": "Compile findings into a structured report.",
+            "result": {
+                "error": "AI selected an unsupported tool.",
+                "recovered": false
+            }
+        }
+    ]
+}

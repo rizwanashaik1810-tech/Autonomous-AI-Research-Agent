@@ -1,0 +1,42 @@
+
+AUTONOMOUS AI RESEARCH AGENT
+SAMPLE RUN 2 - RETRY MECHANISM
+
+Description:
+This test simulates a temporary web search failure.
+The agent retries the search and successfully retrieves
+the simulated search results.
+
+Objective:
+To verify that the agent can recover from a temporary
+web search failure by retrying the operation.
+
+Test scenario:
+1. First web search returns a simulated error.
+2. Agent detects the failure.
+3. Agent retries the web search.
+4. Second attempt returns simulated search results.
+5. Test passes successfully.
+
+Actual test result:
+PASSED
+
+-----------------------------------------
+ACTUAL TEST OUTPUT:
+-----------------------------------------
+
+============================================================ test session starts =============================================================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\rizwa\OneDrive\Desktop\Autonomous_AI_Research_Agent\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\rizwa\OneDrive\Desktop\Autonomous_AI_Research_Agent
+plugins: anyio-4.16.0
+collected 1 item                                                                                                                              
+
+tests/test_agent.py::test_search_retries_after_failure [RETRY] Attempt 1 failed: Temporary search failure
+PASSED
+
+============================================================= 1 passed in 1.18s ==============================================================
+
+Conclusion:
+The retry mechanism successfully recovered from the
+simulated temporary search failure.

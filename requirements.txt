@@ -1,0 +1,6 @@
+
+groq
+ddgs
+python-dotenv
+pydantic
+pytest
